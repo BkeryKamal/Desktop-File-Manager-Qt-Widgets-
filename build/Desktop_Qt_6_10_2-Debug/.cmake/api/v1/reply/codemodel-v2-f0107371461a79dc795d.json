@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-b735b2e79e43d426c468.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "file_exp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "file_exp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-file_exp-Debug-b00a1bc9aa16d5317b8f.json",
+					"name" : "file_exp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "file_exp_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-file_exp_autogen-Debug-232e4444d9e3be5ff4b4.json",
+					"name" : "file_exp_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "file_exp_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-file_exp_autogen_timestamp_deps-Debug-1ed864ed0568f9498287.json",
+					"name" : "file_exp_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug",
+		"source" : "/home/bkr/QTprogect/file/file_exp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

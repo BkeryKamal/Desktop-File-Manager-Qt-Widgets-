@@ -1,0 +1,9 @@
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/file_exp.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/edit_cache.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/rebuild_cache.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/list_install_components.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/install.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/install/local.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/install/strip.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/file_exp_autogen_timestamp_deps.dir
+/home/bkr/QTprogect/file/file_exp/build/Desktop_Qt_6_10_2-Debug/CMakeFiles/file_exp_autogen.dir
